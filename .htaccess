@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^u/([a-f0-9]{6,8})$ index.php?u=$1 [L,QSA]
